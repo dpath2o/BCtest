@@ -1,0 +1,340 @@
+Fri Oct 10 06:10:40 AEDT 2025 ./cice.setup --case boxTest1 -g gbox80 -m gadi1 -e intel -p 1x1 -s boxforcee,boxclosed,buildincremental
+Fri Oct 10 06:10:40 AEDT 2025 ./cice.setup adding namelist modes set_nml.gbox80
+Fri Oct 10 06:10:40 AEDT 2025 ./cice.setup adding namelist modes set_nml.boxforcee
+Fri Oct 10 06:10:40 AEDT 2025 ./cice.setup adding namelist modes set_nml.boxclosed
+Fri Oct 10 06:10:41 AEDT 2025 ./cice.setup adding namelist modes set_env.buildincremental
+Fri Oct 10 06:15:15 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251010-061349
+Fri Oct 10 06:16:09 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Fri Oct 10 06:18:17 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Fri Oct 10 06:18:53 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152014649.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251010-061831
+Fri Oct 10 06:18:53 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152014649.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 14 04:41:07 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251014-044101
+Tue Oct 14 04:43:11 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251014-044153
+Tue Oct 14 04:44:56 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 14 04:45:50 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152277806.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251014-044526
+Tue Oct 14 04:45:50 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152277806.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 14 05:40:27 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251014-053908
+Tue Oct 14 05:40:38 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 14 05:41:32 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152278309.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251014-054103
+Tue Oct 14 05:41:32 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152278309.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 14 06:54:20 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 14 06:55:07 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152280444.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251014-065445
+Tue Oct 14 06:55:07 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152280444.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 14 07:24:05 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 14 07:24:58 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152281570.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251014-072423
+Tue Oct 14 07:24:58 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152281570.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 14 12:00:15 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251014-115956
+Tue Oct 14 12:00:22 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 14 12:01:32 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152290387.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251014-120054
+Tue Oct 14 12:01:32 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152290387.gadi-pbs.SC: CICE run completed successfully
+Wed Oct 15 01:00:04 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 01:01:00 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152373366.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-010058
+Wed Oct 15 01:01:00 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152373366.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 01:09:28 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 01:10:09 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152373856.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-011007
+Wed Oct 15 01:10:09 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152373856.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 01:10:09 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152373856.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 01:17:39 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 01:18:21 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374118.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-011820
+Wed Oct 15 01:18:21 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374118.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 01:18:21 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374118.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 01:20:42 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 01:21:26 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374200.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-012124
+Wed Oct 15 01:21:26 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374200.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 01:21:26 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374200.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 01:28:08 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 01:28:53 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374275.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-012852
+Wed Oct 15 01:28:53 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374275.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 01:28:53 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374275.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 01:37:01 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 01:37:34 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374594.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-013733
+Wed Oct 15 01:37:34 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374594.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 01:37:34 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374594.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 01:39:05 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 01:39:34 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374617.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-013933
+Wed Oct 15 01:39:34 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374617.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 01:39:34 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374617.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 01:42:10 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 01:42:39 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374654.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-014238
+Wed Oct 15 01:42:39 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374654.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 01:42:39 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374654.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 01:56:20 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251015-015501
+Wed Oct 15 01:56:35 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 01:58:26 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374948.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-015825
+Wed Oct 15 01:58:26 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374948.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 01:58:26 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152374948.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 02:37:57 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251015-023734
+Wed Oct 15 02:38:04 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 02:38:49 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152375902.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-023847
+Wed Oct 15 02:38:49 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152375902.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 02:38:49 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152375902.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 03:10:57 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 03:11:56 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377535.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-031155
+Wed Oct 15 03:11:57 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377535.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 03:11:57 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377535.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 03:13:47 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251015-031324
+Wed Oct 15 03:14:05 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 03:14:50 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377585.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-031448
+Wed Oct 15 03:14:50 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377585.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 03:14:50 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377585.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 03:21:43 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251015-032120
+Wed Oct 15 03:21:47 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 03:22:19 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377687.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-032217
+Wed Oct 15 03:22:19 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377687.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 03:22:19 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377687.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 03:39:47 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251015-033924
+Wed Oct 15 03:40:28 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 03:41:35 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377890.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-034100
+Wed Oct 15 03:41:35 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377890.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 03:41:35 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152377890.gadi-pbs.SC: CICE run completed successfully
+Wed Oct 15 03:49:55 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 03:51:50 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251015-035031
+Wed Oct 15 03:54:53 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 03:56:39 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152378982.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-035616
+Wed Oct 15 03:56:39 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152378982.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 03:56:39 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152378982.gadi-pbs.SC: CICE run completed successfully
+Wed Oct 15 03:57:11 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 03:58:13 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152379760.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-035752
+Wed Oct 15 03:58:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152379760.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 03:58:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152379760.gadi-pbs.SC: CICE run completed successfully
+Wed Oct 15 04:06:20 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 04:08:00 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152380795.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-040737
+Wed Oct 15 04:08:00 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152380795.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 04:08:00 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152380795.gadi-pbs.SC: CICE run completed successfully
+Wed Oct 15 04:09:20 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 04:11:10 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152380910.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-041048
+Wed Oct 15 04:11:10 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152380910.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 04:11:10 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152380910.gadi-pbs.SC: CICE run completed successfully
+Wed Oct 15 04:28:19 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251015-042757
+Wed Oct 15 04:28:27 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 04:29:25 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152382079.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-042902
+Wed Oct 15 04:29:25 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152382079.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 04:29:25 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152382079.gadi-pbs.SC: CICE run completed successfully
+Wed Oct 15 04:31:23 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 04:32:19 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152382119.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-043156
+Wed Oct 15 04:32:19 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152382119.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 04:32:19 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152382119.gadi-pbs.SC: CICE run completed successfully
+Wed Oct 15 06:09:34 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251015-060815
+Wed Oct 15 06:19:47 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 06:20:24 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152384844.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-062023
+Wed Oct 15 06:20:24 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152384844.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 06:20:24 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152384844.gadi-pbs.SC: CICE run did NOT complete
+Wed Oct 15 06:44:46 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251015-064429
+Wed Oct 15 06:44:52 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 06:46:08 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152386474.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-064522
+Wed Oct 15 06:46:08 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152386474.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 06:46:08 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152386474.gadi-pbs.SC: CICE run completed successfully
+Wed Oct 15 07:08:01 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251015-070640
+Wed Oct 15 07:08:15 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Wed Oct 15 07:09:32 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152387277.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251015-070847
+Wed Oct 15 07:09:32 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152387277.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Wed Oct 15 07:09:32 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152387277.gadi-pbs.SC: CICE run completed successfully
+Thu Oct 16 00:34:46 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251016-003319
+Thu Oct 16 00:36:11 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Thu Oct 16 00:37:32 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152435179.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251016-003649
+Thu Oct 16 00:37:32 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152435179.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Thu Oct 16 00:37:32 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152435179.gadi-pbs.SC: CICE run completed successfully
+Thu Oct 16 00:55:37 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Thu Oct 16 00:57:00 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152435925.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251016-005607
+Thu Oct 16 00:57:00 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152435925.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Thu Oct 16 00:57:00 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152435925.gadi-pbs.SC: CICE run completed successfully
+Thu Oct 16 02:04:52 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Thu Oct 16 02:06:01 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152439021.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251016-020512
+Thu Oct 16 02:06:01 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152439021.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Thu Oct 16 02:06:01 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152439021.gadi-pbs.SC: CICE run completed successfully
+Thu Oct 16 02:12:08 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Thu Oct 16 02:13:45 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152439530.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251016-021242
+Thu Oct 16 02:13:45 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152439530.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Thu Oct 16 02:13:45 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152439530.gadi-pbs.SC: CICE run completed successfully
+Thu Oct 16 02:18:19 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Thu Oct 16 02:19:24 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152440078.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251016-021834
+Thu Oct 16 02:19:24 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152440078.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Thu Oct 16 02:19:24 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152440078.gadi-pbs.SC: CICE run completed successfully
+Fri Oct 17 06:08:57 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251017-060828
+Fri Oct 17 06:10:45 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Fri Oct 17 06:11:20 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152622381.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251017-061119
+Fri Oct 17 06:11:20 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152622381.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Fri Oct 17 06:11:20 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152622381.gadi-pbs.SC: CICE run did NOT complete
+Fri Oct 17 06:19:41 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251017-061822
+Fri Oct 17 06:19:59 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Fri Oct 17 06:21:31 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152622539.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251017-062044
+Fri Oct 17 06:21:31 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152622539.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Fri Oct 17 06:21:31 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152622539.gadi-pbs.SC: CICE run completed successfully
+Fri Oct 17 08:06:08 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251017-080604
+Fri Oct 17 08:06:16 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Fri Oct 17 08:07:28 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152625069.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251017-080644
+Fri Oct 17 08:07:28 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152625069.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Fri Oct 17 08:07:28 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152625069.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 00:26:12 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-002450
+Sat Oct 18 00:53:11 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-005211
+Sat Oct 18 00:53:29 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 00:54:35 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152714738.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-005350
+Sat Oct 18 00:54:35 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152714738.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 00:54:35 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152714738.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 01:53:20 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-015156
+Sat Oct 18 01:53:29 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 01:54:31 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152717544.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-015343
+Sat Oct 18 01:54:31 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152717544.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 01:54:31 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152717544.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 03:43:22 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-034200
+Sat Oct 18 03:43:33 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 03:44:35 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152723048.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-034345
+Sat Oct 18 03:44:35 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152723048.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 03:44:35 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152723048.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 04:06:25 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-040435
+Sat Oct 18 04:06:30 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 04:07:22 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152725530.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-040637
+Sat Oct 18 04:07:22 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152725530.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 04:07:22 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152725530.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 04:14:59 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-041336
+Sat Oct 18 04:15:45 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 04:16:41 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152725610.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-041558
+Sat Oct 18 04:16:41 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152725610.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 04:16:41 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152725610.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 05:16:31 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-051619
+Sat Oct 18 05:16:38 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 05:17:39 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152727626.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-051656
+Sat Oct 18 05:17:39 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152727626.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 05:17:39 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152727626.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 05:28:48 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 05:29:43 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152729280.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-052857
+Sat Oct 18 05:29:43 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152729280.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 05:29:43 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152729280.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 06:13:53 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 06:14:42 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152730538.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-061400
+Sat Oct 18 06:14:42 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152730538.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 06:14:42 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152730538.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 06:21:33 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 06:22:23 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152730937.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-062140
+Sat Oct 18 06:22:23 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152730937.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 06:22:23 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152730937.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 06:55:49 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-065529
+Sat Oct 18 06:58:57 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-065732
+Sat Oct 18 06:59:29 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 07:00:20 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732203.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-065938
+Sat Oct 18 07:00:20 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732203.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 07:00:20 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732203.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 07:02:11 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 07:02:57 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732421.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-070217
+Sat Oct 18 07:02:57 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732421.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 07:02:57 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732421.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 07:10:31 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 07:11:56 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732522.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-071115
+Sat Oct 18 07:11:56 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732522.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 07:11:56 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732522.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 07:17:20 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 07:18:07 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732837.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-071726
+Sat Oct 18 07:18:07 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732837.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 07:18:07 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152732837.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 07:28:05 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 07:29:16 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152733392.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-072821
+Sat Oct 18 07:29:16 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152733392.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 07:29:16 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152733392.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 07:33:36 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 07:34:41 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734126.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-073357
+Sat Oct 18 07:34:41 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734126.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 07:34:41 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734126.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 07:43:47 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 07:44:57 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734744.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-074358
+Sat Oct 18 07:44:57 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734744.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 07:44:57 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734744.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 07:49:46 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 07:50:36 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734945.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-074953
+Sat Oct 18 07:50:36 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734945.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 07:50:36 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734945.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 07:57:59 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 07:58:58 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734984.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-075812
+Sat Oct 18 07:58:58 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734984.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 07:58:58 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152734984.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 20:30:14 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 20:30:30 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152768085.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-203027
+Sat Oct 18 20:30:30 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152768085.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 20:30:30 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152768085.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 21:00:03 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 21:00:17 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152769960.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-210015
+Sat Oct 18 21:00:17 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152769960.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 21:00:17 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152769960.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 21:07:29 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 21:07:53 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152770401.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-210745
+Sat Oct 18 21:07:53 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152770401.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 21:07:53 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152770401.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 21:08:37 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 21:08:51 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152770448.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-210849
+Sat Oct 18 21:08:51 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152770448.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 21:08:51 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152770448.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 22:37:46 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-223717
+Sat Oct 18 22:38:01 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 22:38:17 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152776185.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-223814
+Sat Oct 18 22:38:17 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152776185.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 22:38:17 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152776185.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 22:43:37 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-224310
+Sat Oct 18 22:43:52 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 22:44:05 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152776525.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-224402
+Sat Oct 18 22:44:05 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152776525.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 22:44:05 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152776525.gadi-pbs.SC: CICE run completed successfully
+Sat Oct 18 22:51:08 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251018-225040
+Sat Oct 18 22:51:16 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sat Oct 18 22:51:30 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152777014.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251018-225128
+Sat Oct 18 22:51:30 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152777014.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sat Oct 18 22:51:30 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152777014.gadi-pbs.SC: CICE run completed successfully
+Sun Oct 19 01:26:29 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251019-012608
+Sun Oct 19 01:26:36 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Sun Oct 19 01:26:56 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152788902.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251019-012653
+Sun Oct 19 01:26:56 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152788902.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Sun Oct 19 01:26:56 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152788902.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 02:01:41 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251021-020020
+Tue Oct 21 03:01:35 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251021-030113
+Tue Oct 21 03:01:48 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 03:03:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152915360.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-030312
+Tue Oct 21 03:03:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152915360.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 03:03:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152915360.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 03:42:48 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 03:43:36 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152917603.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-034333
+Tue Oct 21 03:43:36 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152917603.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 03:43:36 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152917603.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 04:49:43 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251021-044923
+Tue Oct 21 04:49:54 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 04:51:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152920395.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-045111
+Tue Oct 21 04:51:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152920395.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 04:51:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152920395.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 05:13:03 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 05:13:32 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251021-051313
+Tue Oct 21 05:13:45 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152921813.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-051343
+Tue Oct 21 05:13:45 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152921813.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 05:13:45 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152921813.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 05:15:24 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251021-051404
+Tue Oct 21 05:15:37 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 05:16:38 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152921853.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-051636
+Tue Oct 21 05:16:38 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152921853.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 05:16:38 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152921853.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 05:18:56 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 05:19:46 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922031.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-051944
+Tue Oct 21 05:19:46 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922031.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 05:19:46 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922031.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 05:22:20 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251021-052059
+Tue Oct 21 05:22:25 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 05:23:07 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922230.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-052305
+Tue Oct 21 05:23:08 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922230.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 05:23:08 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922230.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 05:26:17 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 05:27:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922288.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-052711
+Tue Oct 21 05:27:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922288.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 05:27:14 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922288.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 05:32:57 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251021-053208
+Tue Oct 21 05:33:05 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 05:33:56 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922387.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-053353
+Tue Oct 21 05:33:56 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922387.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 05:33:56 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922387.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 05:37:43 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 05:38:37 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922426.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-053833
+Tue Oct 21 05:38:37 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922426.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 05:38:37 AEDT 2025 /local/spool/pbs/mom_priv/jobs/152922426.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 22:50:51 AEDT 2025 ./cice.build:boxTest1 build completed cice.bldlog.251021-225022
+Tue Oct 21 22:51:00 AEDT 2025 ./cice.submit: boxTest1 job submitted
+Tue Oct 21 22:51:50 AEDT 2025 /local/spool/pbs/mom_priv/jobs/153020919.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/cice.runlog.251021-225148
+Tue Oct 21 22:51:50 AEDT 2025 /local/spool/pbs/mom_priv/jobs/153020919.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/boxTest/boxTest1/logs/ice_diag.d
+Tue Oct 21 22:51:50 AEDT 2025 /local/spool/pbs/mom_priv/jobs/153020919.gadi-pbs.SC: CICE run completed successfully
+Tue Oct 21 23:09:31 AEDT 2025 ./cice.build:BCtest1 build completed cice.bldlog.251021-230805
+Tue Oct 21 23:15:06 AEDT 2025 /local/spool/pbs/mom_priv/jobs/153022541.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/BCtest/BCtest1/logs/cice.runlog.251021-231503
+Tue Oct 21 23:15:06 AEDT 2025 /local/spool/pbs/mom_priv/jobs/153022541.gadi-pbs.SC: CICE output file is /home/581/da1339/AFIM/src/BCtest/BCtest1/logs/ice_diag.d
+Tue Oct 21 23:15:06 AEDT 2025 /local/spool/pbs/mom_priv/jobs/153022541.gadi-pbs.SC: CICE run completed successfully

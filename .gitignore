@@ -1,0 +1,41 @@
+# Logs
+*.runlog.*
+*.bldlog.*
+logs/
+*.log
+ Build artifacts
+*.o
+*.obj
+*.mod
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+# CMake & build dirs
+build/
+bld/
+obj/
+CMakeFiles/
+cmake-build*/
+*_deps/
+CMakeCache.txt
+cmake_install.cmake
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data / heavy outputs
+*.nc
+*.zarr/
+*.tmp
+
+# Docs (keep code lean)
+doc/
+icepack/doc/
+*/doc/
+
+# System
+.DS_Store
